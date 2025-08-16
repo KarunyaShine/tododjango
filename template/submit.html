@@ -1,0 +1,19 @@
+{% extends 'layout.html' %}
+{%block title%}
+
+{% endblock title %}
+
+{% block body %}
+<h2>Submitted Data</h2>
+
+<h3>All Todos:</h3>
+<ul>
+  {% for item in all_todos %}
+    <li>
+      <strong>{{ item.title }}</strong>> - {{ item.description }} [{{ item.completed|yesno:"Done,Pending" }}]
+    </li>
+    
+  {% endfor %}
+</ul>
+
+{% endblock body %}

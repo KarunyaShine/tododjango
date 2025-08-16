@@ -1,0 +1,9 @@
+.for{
+    max-width: 340px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: rgba(0, 0, 0, 0.1) 0 0 10px;
+    border: 2px solid red;
+}
